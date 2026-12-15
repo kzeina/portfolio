@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zeina Khadem</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+  <!-- p5.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.js"></script>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">Zeina Khadem</div>
+
+    <div class="nav-right">
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#works">Works</a></li>
+        <li><a href="#capstone">Capstone</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <a href="CV/ZeinaKhademCV.pdf" class="cv-button" download>Download CV</a>
+    </div>
+  </nav>
+
+  <!-- HOME -->
+  <section id="home" class="section home">
+    <div class="home-layout">
+
+      <div class="home-left">
+        <div class="portrait-container">
+          <div id="p5-sketch"></div>
+        </div>
+      </div>
+
+      <div class="home-right">
+        <h1 class="name">
+          Zeina <span>Khadem</span>
+        </h1>
+
+        <p class="subtitle">New York University Student, Class of 2027</p>
+
+        <p id="typing-text"></p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <h2>About Me</h2>
+
+    <div class="about-layout">
+      <!-- LEFT -->
+      <div class="about-left">
+        <div class="about-card">
+          <div class="about-info-grid">
+            <p><span class="info-label">user:</span> zeina_khadem</p>
+            <p><span class="info-label">role:</span> interactive_media_student</p>
+            <p><span class="info-label">university:</span> nyuad</p>
+            <p><span class="info-label">class of:</span> 2027</p>
+            <p><span class="info-label">focus:</span> code × design</p>
+            <p><span class="info-label">based_in:</span> abu_dhabi</p>
+          </div>
+
+          <br>
+
+          <p class="about-text">
+            Most of what I make is interactive, usually websites or games, and every now and then I love getting into
+            hardware and building something physical. I'm from Lebanon and based in Abu Dhabi. When I'm not coding, I'm
+            usually reading or listening to music, and Spider-Man has been my favorite for as long as I can remember.
+          </p>
+
+        </div>
+
+        <p class="drag-instruction">
+          drag the stickers onto the board :)
+        </p>
+        <p class="scroll-hint">scroll to see more ↓</p>
+
+        <!-- STICKERS -->
+        <div class="sticker-tray">
+          <img src="images/books.png" class="sticker" draggable="true">
+          <img src="images/butterfly.png" class="sticker" draggable="true">
+          <img src="images/swirl.png" class="sticker" draggable="true">
+          <img src="images/vinyl.png" class="sticker" draggable="true">
+          <img src="images/car.png" class="sticker" draggable="true">
+          <img src="images/star.png" class="sticker" draggable="true">
+          <img src="images/sunpatch.png" class="sticker" draggable="true">
+          <img src="images/a.png" class="sticker" draggable="true">
+          <img src="images/b.png" class="sticker" draggable="true">
+          <img src="images/c.png" class="sticker" draggable="true">
+          <img src="images/d.png" class="sticker" draggable="true">
+          <img src="images/e.png" class="sticker" draggable="true">
+          <img src="images/f.png" class="sticker" draggable="true">
+          <img src="images/g.png" class="sticker" draggable="true">
+          <img src="images/h.png" class="sticker" draggable="true">
+          <img src="images/i.png" class="sticker" draggable="true">
+          <img src="images/j.png" class="sticker" draggable="true">
+          <img src="images/k.png" class="sticker" draggable="true">
+          <img src="images/l.png" class="sticker" draggable="true">
+          <img src="images/m.png" class="sticker" draggable="true">
+          <img src="images/n.png" class="sticker" draggable="true">
+          <img src="images/o.png" class="sticker" draggable="true">
+          <img src="images/p.png" class="sticker" draggable="true">
+          <img src="images/q.png" class="sticker" draggable="true">
+          <img src="images/r.png" class="sticker" draggable="true">
+          <img src="images/s.png" class="sticker" draggable="true">
+          <img src="images/t.png" class="sticker" draggable="true">
+          <img src="images/u.png" class="sticker" draggable="true">
+          <img src="images/v.png" class="sticker" draggable="true">
+          <img src="images/w.png" class="sticker" draggable="true">
+          <img src="images/x.png" class="sticker" draggable="true">
+          <img src="images/y.png" class="sticker" draggable="true">
+          <img src="images/z.png" class="sticker" draggable="true">
+        </div>
+      </div>
+
+      <!-- RIGHT -->
+      <div class="about-right">
+        <div class="corkboard" id="corkboard">
+        </div>
+        <button id="clearBoard" class="reset-button">reset board</button>
+      </div>
+
+    </div>
+
+
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section">
+    <h2>Experience</h2>
+
+    <div class="experience-box">
+      <p class="experience-prompt">&gt; experience.log</p>
+
+      <article class="job">
+        <p class="job-title"><span class="job-date"> Summer 2024</span> data_science_intern @ ESEME Energy L.L.C.</p>
+        <p class="job-description">Worked on a content creation project and practiced data analysis.</p>
+      </article>
+
+      <article class="job">
+        <p class="job-title"><span class="job-date">Spring 2025</span> field_researcher @ Prof. Morgan Hardy, NYUAD × AD
+          Chamber of Commerce</p>
+        <p class="job-description">Collected and analyzed survey data on Abu Dhabi's neighborhood grocery stores
+          (baqalas) for
+          the Inclusive Data Literacy class.</p>
+      </article>
+
+      <article class="job">
+        <p class="job-title"><span class="job-date"> Summer 2025</span> software_dev_intern @ Odoo, Dubai</p>
+        <p class="job-description">Resolved practice tickets in the development department to learn Odoo's workflow,
+          using Git
+          for version control, working with databases, and building with XML.</p>
+      </article>
+
+
+      <article class="job">
+        <p class="job-title"><span class="job-date"> Fall 2025</span> hackathon_student_assistant @ Prof. Sana Odeh,
+          Hackathon for Social Good in the Arab World, NYUAD</p>
+        <p class="job-description">Administrative tasks to keep the hackathon website up to date.</p>
+      </article>
+
+      <article class="job">
+        <p class="job-title"><span class="job-date"> Fall 2025</span> robot_design_team @ Prof. Merritt Moore, NYUAD</p>
+        <p class="job-description">Designed a robot for Professor Moore which she danced with at GITEX.</p>
+      </article>
+
+      <article class="job">
+        <p class="job-title"><span class="job-date"> Summer 2026</span> research_assistant @ Prof. Suphan Kirmizialtin,
+          NYUAD</p>
+        <p class="job-description">Compared transcription methods on a series of documents from Qatar Digital Library,
+          the
+          research is being presented at the Computational Humanities Research Conference in 2027.</p>
+      </article>
+
+
+    </div>
+  </section>
+
+
+  <!-- WORKS -->
+  <section id="works" class="section">
+    <h2>Works</h2>
+
+    <div class="projects-grid">
+
+      <!-- WORK 1 -->
+      <article class="project-card" tabindex="0">
+        <div class="project-image">img</div>
+        <div class="project-text">
+          <p class="project-number">&gt; 01</p>
+          <h3 class="project-title">title</h3>
+          <p class="project-summary">description</p>
+          <p class="project-open-hint">open +</p>
+        </div>
+        <div class="project-details">
+          <p class="project-details-text">details</p>
+          <a class="project-link">view</a>
+        </div>
+      </article>
+
+      <!-- WORK 2 -->
+      <article class="project-card" tabindex="0">
+        <div class="project-image">img</div>
+        <div class="project-text">
+          <p class="project-number">&gt; 02</p>
+          <h3 class="project-title">title</h3>
+          <p class="project-summary">description</p>
+          <p class="project-open-hint">open +</p>
+        </div>
+        <div class="project-details">
+          <p class="project-details-text">details</p>
+          <a class="project-link">view</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- CAPSTONE -->
+  <section id="capstone" class="section">
+    <h2>Capstone</h2>
+
+    <div class="capstone-grid">
+
+      <!-- title -->
+      <div class="capstone-box capstone-title-box">
+        <p class="capstone-subtitle">Capstone Project - 2027</p>
+        <h3 class="capstone-title">Remember When</h3>
+        <p class="capstone-team">with Afra Bin Jerais, Genesis Reyes Casas </p>
+      </div>
+
+      <!-- concept -->
+      <div class="capstone-box wide-box">
+        <p class="box-heading">&gt; concept</p>
+        <p class="box-text"> What makes our idea of childhood?</p>
+      </div>
+
+      <!-- aims -->
+      <div class="capstone-box">
+        <p class="box-heading">&gt; aims</p>
+        <p class="box-text">A longing and yearning for the idea of childhood. </p>
+      </div>
+
+      <!-- blog link -->
+      <a class="capstone-box blog-box"
+        href="https://app.notion.com/p/Zeina-s-Capstone-Blog-d83f9a174ad882948f6601b7dee70844?source=copy_link"
+        target="_blank" rel="noopener">
+        <span class="box-heading">&gt; blog</span>
+        <span class="blog-link-text">Read the process :)</span>
+      </a>
+
+      <!-- development -->
+      <div class="capstone-box wide-box">
+        <p class="box-heading">&gt; development</p>
+        <p class="box-text">prototypes, pivots we took</p>
+      </div>
+
+      <!-- documentation (placeholders) -->
+      <div class="capstone-box photo-placeholder">photo</div>
+      <div class="capstone-box photo-placeholder">photo</div>
+    </div>
+  </section>
+
+  <!-- RESEARCH -->
+  <section id="research" class="section">
+    <h2>Research</h2>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <h2>Contact</h2>
+
+    <div class="contact-content">
+
+      <div class="message-box">
+        <p class="message-line">&gt; contact_zeina</p>
+        <p class="message-line status">&gt; status: waiting...</p>
+
+        <div class="message-input-row">
+          <span>&gt; message:</span>
+          <input type="text" id="messageInput" placeholder="type your message..." />
+        </div>
+
+        <button id="sendBtn" class="send-button">send</button>
+
+        <div id="chatBox" class="chat-box"></div>
+
+        <p class="email-line">
+          or email directly: <span id="emailCopy">znk217@nyu.edu</span>
+        </p>
+      </div>
+
+      <div class="contact-right">
+
+        <h3 class="contact-title">other ways to reach me</h3>
+
+        <div class="contact-link">
+          <span>linkedin</span>
+          <a href="https://www.linkedin.com/in/zeina-khadem-0aa1462aa/" target="_blank">connect</a>
+        </div>
+
+        <div class="contact-link">
+          <span>github</span>
+          <a href="https://github.com/kzeina" target="_blank">projects</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- WORK POPUP -->
+  <div class="popup-overlay" id="workPopup" aria-hidden="true">
+    <div class="popup-box" role="dialog" aria-modal="true">
+      <button class="popup-close-button" id="workPopupClose" aria-label="close">[x]</button>
+      <div id="workPopupContent"></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>
